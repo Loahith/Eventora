@@ -1,0 +1,137 @@
+/* Eventora — Stage 4 Finance, Bookings & Sponsorship Hub */
+.fh-page {
+  width: 100%;
+  max-width: 1480px;
+  margin: 0 auto;
+  color: var(--ev-ink, #1b1740);
+  font-family: "DM Sans", system-ui, sans-serif;
+}
+
+.fh-header {
+  margin-bottom: 16px;
+}
+
+.fh-header h2 {
+  margin: 0;
+  font-family: "Sora", sans-serif;
+}
+
+.fh-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.fh-tab {
+  border: 1px solid var(--ev-line, #e4e1f3);
+  background: #fff;
+  color: var(--ev-ink, #1b1740);
+  border-radius: 10px;
+  padding: 8px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.fh-tab.active {
+  background: var(--ev-violet, #5b3df5);
+  border-color: var(--ev-violet, #5b3df5);
+  color: #fff;
+}
+
+.fh-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.fh-stat {
+  background: #fff;
+  border: 1px solid var(--ev-line, #e4e1f3);
+  border-radius: 12px;
+  padding: 14px 16px;
+}
+
+.fh-stat strong {
+  display: block;
+  font-size: 20px;
+  font-family: "Sora", sans-serif;
+}
+
+.fh-stat span {
+  font-size: 12px;
+  color: #625c7d;
+}
+
+.fh-panel {
+  background: #fff;
+  border: 1px solid var(--ev-line, #e4e1f3);
+  border-radius: 14px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.fh-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.fh-table {
+  width: 100%;
+  min-width: 720px;
+  border-collapse: collapse;
+}
+
+.fh-table th,
+.fh-table td {
+  text-align: left;
+  padding: 10px;
+  border-bottom: 1px solid #f0eef7;
+  font-size: 13px;
+}
+
+.fh-table th {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.7px;
+  color: #7c7794;
+}
+
+.fh-badge {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: #f0eef7;
+  color: #1b1740;
+}
+
+.fh-btn {
+  border: 1px solid var(--ev-violet, #5b3df5);
+  background: var(--ev-violet, #5b3df5);
+  color: #fff;
+  border-radius: 8px;
+  padding: 6px 11px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.fh-btn.secondary {
+  background: #fff;
+  color: var(--ev-ink, #1b1740);
+  border-color: var(--ev-line, #e4e1f3);
+}
+
+.fh-alert {
+  padding: 10px 14px;
+  border-radius: 10px;
+  margin-bottom: 14px;
+  font-size: 13px;
+  background: #fff6f6;
+  border: 1px solid #f3c1c1;
+  color: #9e1f1f;
+}

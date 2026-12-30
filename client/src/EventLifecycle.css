@@ -1,0 +1,197 @@
+/* Eventora — Stage 2 Event Lifecycle, Approvals & Categories */
+.el-page {
+  width: 100%;
+  max-width: 1480px;
+  margin: 0 auto;
+  color: var(--ev-ink, #1b1740);
+  font-family: "DM Sans", system-ui, sans-serif;
+}
+
+.el-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.el-header h2 {
+  margin: 0;
+  font-family: "Sora", sans-serif;
+}
+
+.el-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.el-tab {
+  border: 1px solid var(--ev-line, #e4e1f3);
+  background: #fff;
+  color: var(--ev-ink, #1b1740);
+  border-radius: 10px;
+  padding: 8px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.el-tab.active {
+  background: var(--ev-violet, #5b3df5);
+  border-color: var(--ev-violet, #5b3df5);
+  color: #fff;
+}
+
+.el-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.el-stat-card {
+  background: #fff;
+  border: 1px solid var(--ev-line, #e4e1f3);
+  border-radius: 12px;
+  padding: 14px 16px;
+}
+
+.el-stat-card strong {
+  display: block;
+  font-size: 22px;
+  font-family: "Sora", sans-serif;
+}
+
+.el-stat-card span {
+  font-size: 12px;
+  color: #625c7d;
+}
+
+.el-panel {
+  background: #fff;
+  border: 1px solid var(--ev-line, #e4e1f3);
+  border-radius: 14px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.el-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.el-table {
+  width: 100%;
+  min-width: 780px;
+  border-collapse: collapse;
+}
+
+.el-table th,
+.el-table td {
+  text-align: left;
+  padding: 11px 10px;
+  border-bottom: 1px solid #f0eef7;
+  font-size: 13px;
+}
+
+.el-table th {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.7px;
+  color: #7c7794;
+}
+
+.el-status {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: #f0eef7;
+  color: #1b1740;
+}
+
+.el-status.PUBLISHED,
+.el-status.APPROVED {
+  background: #e6f7ed;
+  color: #136f3b;
+}
+
+.el-status.SUBMITTED,
+.el-status.CHANGES_REQUESTED {
+  background: #fff4df;
+  color: #9a5b00;
+}
+
+.el-status.REJECTED,
+.el-status.CANCELLED {
+  background: #fdecec;
+  color: #a12020;
+}
+
+.el-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.el-btn {
+  border: 1px solid var(--ev-violet, #5b3df5);
+  background: var(--ev-violet, #5b3df5);
+  color: #fff;
+  border-radius: 8px;
+  padding: 5px 10px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.el-btn.secondary {
+  background: #fff;
+  color: var(--ev-ink, #1b1740);
+  border-color: var(--ev-line, #e4e1f3);
+}
+
+.el-btn.danger {
+  background: #b92b27;
+  border-color: #b92b27;
+  color: #fff;
+}
+
+.el-form-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.el-form-row input,
+.el-form-row select {
+  min-height: 38px;
+  border: 1px solid var(--ev-line, #e4e1f3);
+  border-radius: 10px;
+  padding: 7px 10px;
+  font-size: 13px;
+}
+
+.el-alert {
+  padding: 10px 14px;
+  border-radius: 10px;
+  margin-bottom: 14px;
+  font-size: 13px;
+}
+
+.el-alert.error {
+  background: #fff6f6;
+  border: 1px solid #f3c1c1;
+  color: #9e1f1f;
+}
+
+.el-alert.ok {
+  background: #edf9f2;
+  border: 1px solid #b8e6cb;
+  color: #136f3b;
+}

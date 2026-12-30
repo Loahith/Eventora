@@ -1,0 +1,178 @@
+/* Eventora — Stage 3 Ticket Hub, Waitlist & Payments */
+.th-page {
+  width: 100%;
+  max-width: 1480px;
+  margin: 0 auto;
+  color: var(--ev-ink, #1b1740);
+  font-family: "DM Sans", system-ui, sans-serif;
+}
+
+.th-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.th-header h2 {
+  margin: 0;
+  font-family: "Sora", sans-serif;
+}
+
+.th-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.th-tab {
+  border: 1px solid var(--ev-line, #e4e1f3);
+  background: #fff;
+  color: var(--ev-ink, #1b1740);
+  border-radius: 10px;
+  padding: 8px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.th-tab.active {
+  background: var(--ev-violet, #5b3df5);
+  border-color: var(--ev-violet, #5b3df5);
+  color: #fff;
+}
+
+.th-panel {
+  background: #fff;
+  border: 1px solid var(--ev-line, #e4e1f3);
+  border-radius: 14px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.th-form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.th-form-grid input,
+.th-form-grid select,
+.th-select {
+  min-height: 38px;
+  border: 1px solid var(--ev-line, #e4e1f3);
+  border-radius: 10px;
+  padding: 7px 10px;
+  font-size: 13px;
+}
+
+.th-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.th-table {
+  width: 100%;
+  min-width: 720px;
+  border-collapse: collapse;
+}
+
+.th-table th,
+.th-table td {
+  text-align: left;
+  padding: 10px;
+  border-bottom: 1px solid #f0eef7;
+  font-size: 13px;
+}
+
+.th-table th {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.7px;
+  color: #7c7794;
+}
+
+.th-badge {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: #f0eef7;
+  color: #1b1740;
+}
+
+.th-badge.VERIFIED,
+.th-badge.ACCEPTED,
+.th-badge.active {
+  background: #e6f7ed;
+  color: #136f3b;
+}
+
+.th-badge.OFFERED,
+.th-badge.WAITING,
+.th-badge.PENDING_REVIEW,
+.th-badge.PENDING {
+  background: #fff4df;
+  color: #9a5b00;
+}
+
+.th-badge.EXPIRED,
+.th-badge.FAILED,
+.th-badge.REJECTED,
+.th-badge.inactive {
+  background: #fdecec;
+  color: #a12020;
+}
+
+.th-btn {
+  border: 1px solid var(--ev-violet, #5b3df5);
+  background: var(--ev-violet, #5b3df5);
+  color: #fff;
+  border-radius: 8px;
+  padding: 6px 11px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.th-btn.secondary {
+  background: #fff;
+  color: var(--ev-ink, #1b1740);
+  border-color: var(--ev-line, #e4e1f3);
+}
+
+.th-btn.danger {
+  background: #b92b27;
+  border-color: #b92b27;
+  color: #fff;
+}
+
+.th-alert {
+  padding: 10px 14px;
+  border-radius: 10px;
+  margin-bottom: 14px;
+  font-size: 13px;
+}
+
+.th-alert.error {
+  background: #fff6f6;
+  border: 1px solid #f3c1c1;
+  color: #9e1f1f;
+}
+
+.th-alert.ok {
+  background: #edf9f2;
+  border: 1px solid #b8e6cb;
+  color: #136f3b;
+}
+
+.th-alert.info {
+  background: #f5f4fb;
+  border: 1px solid #d7d2ef;
+  color: #2d2270;
+}

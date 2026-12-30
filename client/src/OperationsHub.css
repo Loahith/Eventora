@@ -1,0 +1,168 @@
+/* Eventora — Stage 5 Operations, Communication & Feedback Hub */
+.oh-page {
+  width: 100%;
+  max-width: 1480px;
+  margin: 0 auto;
+  color: var(--ev-ink, #1b1740);
+  font-family: "DM Sans", system-ui, sans-serif;
+}
+
+.oh-header h2 {
+  margin: 0 0 4px;
+  font-family: "Sora", sans-serif;
+}
+
+.oh-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 14px 0 16px;
+}
+
+.oh-tab {
+  border: 1px solid var(--ev-line, #e4e1f3);
+  background: #fff;
+  color: var(--ev-ink, #1b1740);
+  border-radius: 10px;
+  padding: 8px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.oh-tab.active {
+  background: var(--ev-violet, #5b3df5);
+  border-color: var(--ev-violet, #5b3df5);
+  color: #fff;
+}
+
+.oh-panel {
+  background: #fff;
+  border: 1px solid var(--ev-line, #e4e1f3);
+  border-radius: 14px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.oh-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.oh-stat {
+  background: #fff;
+  border: 1px solid var(--ev-line, #e4e1f3);
+  border-radius: 12px;
+  padding: 14px 16px;
+}
+
+.oh-stat strong {
+  display: block;
+  font-size: 22px;
+  font-family: "Sora", sans-serif;
+}
+
+.oh-stat span {
+  font-size: 12px;
+  color: #625c7d;
+}
+
+.oh-form-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.oh-form-row input,
+.oh-form-row select,
+.oh-select {
+  min-height: 38px;
+  border: 1px solid var(--ev-line, #e4e1f3);
+  border-radius: 10px;
+  padding: 7px 10px;
+  font-size: 13px;
+}
+
+.oh-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.oh-table {
+  width: 100%;
+  min-width: 680px;
+  border-collapse: collapse;
+}
+
+.oh-table th,
+.oh-table td {
+  text-align: left;
+  padding: 10px;
+  border-bottom: 1px solid #f0eef7;
+  font-size: 13px;
+}
+
+.oh-table th {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.7px;
+  color: #7c7794;
+}
+
+.oh-badge {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: #f0eef7;
+  color: #1b1740;
+}
+
+.oh-btn {
+  border: 1px solid var(--ev-violet, #5b3df5);
+  background: var(--ev-violet, #5b3df5);
+  color: #fff;
+  border-radius: 8px;
+  padding: 6px 11px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.oh-btn.secondary {
+  background: #fff;
+  color: var(--ev-ink, #1b1740);
+  border-color: var(--ev-line, #e4e1f3);
+}
+
+.oh-alert {
+  padding: 10px 14px;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  font-size: 13px;
+}
+
+.oh-alert.error {
+  background: #fff6f6;
+  border: 1px solid #f3c1c1;
+  color: #9e1f1f;
+}
+
+.oh-alert.ok {
+  background: #edf9f2;
+  border: 1px solid #b8e6cb;
+  color: #136f3b;
+}
+
+.oh-pref-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid #f0eef7;
+  font-size: 13px;
+}

@@ -1,0 +1,258 @@
+/* =========================================================
+   Eventora — Premium Admin SaaS Design System Layer
+   Clean, flat, zero neon/glow, purple & pastel palette
+   ========================================================= */
+
+:root {
+  --evp-purple: #5425C8;
+  --evp-purple-2: #7545E8;
+  --evp-navy: #171735;
+  --evp-bg: #F5F5FC;
+  --evp-card: #FFFFFF;
+  --evp-ink: #171936;
+  --evp-muted: #74758A;
+  --evp-border: #E6E6F0;
+  --evp-green: #16B66A;
+  --evp-cyan: #13B9C3;
+  --evp-orange: #F59A23;
+  --evp-blue: #3888ED;
+  --evp-pink: #EF477A;
+}
+
+.dashboard-app {
+  background: var(--evp-bg) !important;
+  color: var(--evp-ink);
+}
+
+/* Deep navy sidebar — zero glow */
+.es-sidebar,
+[class*="es-sidebar"] {
+  background: var(--evp-navy) !important;
+  background-image: none !important;
+  border-right: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.es-brand-icon {
+  background: #FFFFFF !important;
+  border-radius: 10px !important;
+  padding: 2px !important;
+  overflow: hidden !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+.es-brand-logo-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.es-sidebar-active,
+.es-sidebar-link.es-sidebar-active {
+  background: var(--evp-purple) !important;
+  color: #FFFFFF !important;
+  border-radius: 10px !important;
+  box-shadow: none !important;
+}
+
+.es-sidebar-pro-card {
+  margin: 10px 0;
+  padding: 12px 13px;
+  border-radius: 12px;
+  background: rgba(117, 69, 232, 0.16);
+  border: 1px solid rgba(117, 69, 232, 0.3);
+  color: #FFFFFF;
+}
+
+.es-sidebar-pro-card strong {
+  display: block;
+  font-size: 12px;
+  font-family: "Sora", "DM Sans", sans-serif;
+  margin-bottom: 2px;
+}
+
+.es-sidebar-pro-card span {
+  display: block;
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.72);
+  line-height: 1.35;
+}
+
+.es-status-dot {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #16B66A;
+  margin-right: 5px;
+  vertical-align: middle;
+}
+
+/* Topbar */
+.dashboard-topbar {
+  background: var(--evp-card) !important;
+  border-bottom: 1px solid var(--evp-border) !important;
+  box-shadow: none !important;
+}
+
+.evp-search-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--evp-bg);
+  border: 1px solid var(--evp-border);
+  border-radius: 10px;
+  padding: 7px 12px;
+  min-width: 240px;
+  max-width: 360px;
+  width: 100%;
+}
+
+.evp-search-box input {
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  width: 100%;
+  font-size: 13px;
+  color: var(--evp-ink);
+  outline: none;
+}
+
+.evp-search-box svg {
+  color: var(--evp-muted);
+  flex-shrink: 0;
+}
+
+/* Welcome banner with subtle conference SVG illustration */
+.dashboard-welcome {
+  position: relative;
+  overflow: hidden;
+  background: var(--evp-card) !important;
+  border: 1px solid var(--evp-border) !important;
+  border-radius: 18px !important;
+  padding: 22px 26px !important;
+  box-shadow: 0 4px 16px rgba(23, 25, 54, 0.04) !important;
+}
+
+.dashboard-welcome > div {
+  position: relative;
+  z-index: 2;
+}
+
+.dashboard-eyebrow {
+  color: var(--evp-purple) !important;
+}
+
+.evp-hero-banner-img {
+  position: absolute;
+  top: 0;
+  right: 0;
+  height: 100%;
+  width: 48%;
+  max-width: 520px;
+  pointer-events: none;
+  opacity: 0.42;
+  z-index: 1;
+  border-radius: 0 18px 18px 0;
+  mask-image: linear-gradient(to left, rgba(0, 0, 0, 1) 55%, rgba(0, 0, 0, 0) 100%);
+  -webkit-mask-image: linear-gradient(to left, rgba(0, 0, 0, 1) 55%, rgba(0, 0, 0, 0) 100%);
+}
+
+/* Stat cards — pastel tints, rounded 16px, thin border, zero glow */
+.dashboard-stat-card {
+  position: relative !important;
+  overflow: hidden !important;
+  border: 1px solid var(--evp-border) !important;
+  border-radius: 16px !important;
+  box-shadow: 0 3px 12px rgba(23, 25, 54, 0.04) !important;
+  background: var(--evp-card) !important;
+  padding-right: 92px !important;
+  min-height: 118px !important;
+  transition: transform 0.15s ease, box-shadow 0.15s ease !important;
+}
+
+.dashboard-stat-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(23, 25, 54, 0.07) !important;
+}
+
+.dashboard-stat-card.tone-purple { background: #F5F2FD !important; }
+.dashboard-stat-card.tone-blue { background: #F0F6FE !important; }
+.dashboard-stat-card.tone-teal { background: #EDF9FA !important; }
+.dashboard-stat-card.tone-green { background: #EEF9F3 !important; }
+.dashboard-stat-card.tone-amber { background: #FFF7EC !important; }
+.dashboard-stat-card.tone-rose { background: #FEF1F5 !important; }
+
+.evp-stat-illus-img {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 76px;
+  height: 76px;
+  object-fit: contain;
+  pointer-events: none;
+  mix-blend-mode: multiply;
+  border-radius: 10px;
+}
+
+.evp-empty-illus-img {
+  width: 116px;
+  height: 116px;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+  margin-bottom: 6px;
+}
+
+.dashboard-stat-value,
+.dashboard-stat-label,
+.dashboard-stat-helper {
+  position: relative;
+  z-index: 1;
+}
+
+/* Panels & lower analytics cards */
+.dashboard-panel,
+.dashboard-upcoming-panel,
+.dashboard-calendar-panel {
+  background: var(--evp-card) !important;
+  border: 1px solid var(--evp-border) !important;
+  border-radius: 16px !important;
+  box-shadow: 0 3px 12px rgba(23, 25, 54, 0.04) !important;
+}
+
+/* Primary purple buttons */
+.dashboard-primary-btn,
+.dashboard-create-btn,
+.dashboard-welcome-actions button[class*="primary"] {
+  background: var(--evp-purple) !important;
+  border-color: var(--evp-purple) !important;
+  color: #FFFFFF !important;
+  box-shadow: none !important;
+}
+
+.dashboard-primary-btn:hover,
+.dashboard-create-btn:hover {
+  background: var(--evp-purple-2) !important;
+}
+
+@media (max-width: 1100px) {
+  .evp-hero-banner-img {
+    display: none;
+  }
+}
+
+@media (max-width: 720px) {
+  .evp-search-box {
+    display: none;
+  }
+  .dashboard-stat-card {
+    padding-right: 76px !important;
+  }
+  .evp-stat-illus-img {
+    width: 58px;
+    height: 58px;
+  }
+}
