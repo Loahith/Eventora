@@ -183,6 +183,6 @@ npm run build
 
 Distributed under the **MIT License**. See [LICENSE](LICENSE) for details.
 
-<p align="center">
-  Developed by <strong>Loahith V</strong>
-</p>
+## 👤 Profile
+Developed by <strong>Loahith V</strong>
+V.S.B ENGINEERING COLLEGE
