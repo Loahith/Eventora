@@ -184,5 +184,5 @@ npm run build
 Distributed under the **MIT License**. See [LICENSE](LICENSE) for details.
 
 <p align="center">
-  Built by <strong>Loahith Vijayakumar</strong>
+  Developed by <strong>Loahith V</strong>
 </p>
